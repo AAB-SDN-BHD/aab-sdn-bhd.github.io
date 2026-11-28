@@ -6,6 +6,9 @@
 <title>Azizi Arshad · CEO &amp; Managing Director, Azizi Arshad Builders</title>
 <meta name="description" content="Digital card of Azizi Arshad, CEO &amp; Managing Director of Azizi Arshad Builders. Design &amp; Build for commercial spaces in Johor.">
 <meta name="theme-color" content="#1B2A38">
+<!-- Declares dark support so Samsung Internet / Chrome do not force-darken; the card keeps its own colours in both modes. -->
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
 <link rel="canonical" href="https://aab-sdn-bhd.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Azizi Arshad · Azizi Arshad Builders">
@@ -22,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="photo.jpg">
 <style>
-:root{--paper:#F4F2EE;--ink:#1B2A38;--sage-d:#4E6A5E;--stone:#E9E4DC;--brass:#B08D57;--ease:cubic-bezier(.22,.8,.24,1);--o:1.7s}
+:root{color-scheme:light dark;--paper:#F4F2EE;--ink:#1B2A38;--sage-d:#4E6A5E;--stone:#E9E4DC;--brass:#B08D57;--ease:cubic-bezier(.22,.8,.24,1);--o:1.7s}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{background:var(--stone);font-family:Jost,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -115,6 +118,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @keyframes photoIn{from{transform:translateY(24px) scale(1.06);opacity:0}to{transform:none;opacity:1}}
 @keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 @keyframes pop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-color-scheme:dark){html,body{background:#E9E4DC;color:#1B2A38}}
 @media (prefers-reduced-motion:reduce){.splash{display:none}.play *{animation:none!important}.sp,.scrim,.card{transition:none}}
 @media (max-height:700px){.back{gap:14px}.qrbox img{width:170px;height:170px}}
 </style>
