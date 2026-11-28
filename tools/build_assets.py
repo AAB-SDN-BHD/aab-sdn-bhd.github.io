@@ -22,10 +22,11 @@ EMAIL = "aziziarshadbuilder@gmail.com"
 IG = "https://instagram.com/aziziarshadbuilders"
 
 
-def stone_portrait(width):
+def stone_portrait(width, crop=True):
     """Crop to head-and-shoulders and tint the white backdrop to Stone (multiply)."""
     im = Image.open(os.path.join(SRC, "portrait-original.jpg")).convert("RGB")
-    im = im.crop((0, 40, 960, 1100))
+    if crop:
+        im = im.crop((0, 40, 960, 1100))
     im = ImageChops.multiply(im, Image.new("RGB", im.size, STONE))
     h = round(im.height * width / im.width)
     return im.resize((width, h), Image.LANCZOS)
@@ -72,8 +73,8 @@ def mark(d, x, y, w, peak, gap):
     d.rectangle([x, y + 171.52 * k, x + 206.97 * k, y + 179.92 * k], fill=BRASS)
 
 
-# 1) Page photo (2x for a ~300px slot)
-kb, q = save_jpeg(stone_portrait(640), os.path.join(ROOT, "photo.jpg"), 80)
+# 1) Page photo: full uncropped portrait (2x for a ~340px slot)
+kb, q = save_jpeg(stone_portrait(720, crop=False), os.path.join(ROOT, "photo.jpg"), 80)
 print(f"photo.jpg {kb} KB q{q}")
 
 # 2) Public vCard (area-only address, small photo)
