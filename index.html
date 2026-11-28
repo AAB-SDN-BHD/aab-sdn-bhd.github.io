@@ -43,7 +43,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .head{position:absolute;top:calc(94px + env(safe-area-inset-top));left:26px;z-index:3}
 .name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:60px;line-height:.9}
 .title{font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);margin-top:14px;line-height:1.6}
-.photo{position:absolute;top:calc(128px + env(safe-area-inset-top));right:-60px;width:min(72%,290px);z-index:1;pointer-events:none;
+.photo{position:absolute;top:calc(clamp(88px,17svh,128px) + env(safe-area-inset-top));right:-60px;width:min(72%,290px,max(190px,calc((100svh - 450px) * 1.17)));z-index:1;pointer-events:none;
   -webkit-mask-image:radial-gradient(ellipse 60% 68% at 50% 36%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 60% 68% at 50% 36%,#000 60%,transparent 100%)}
 .photo img{width:100%;height:auto;display:block}
 .panel{position:absolute;left:0;right:0;bottom:0;z-index:2;color:var(--paper);padding:118px 26px calc(26px + env(safe-area-inset-bottom));
@@ -92,7 +92,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .stage{padding:0;display:block}
   .shell{width:100vw;height:100svh;border-radius:0;box-shadow:none}
 }
-@media (max-height:700px){.panel{padding-top:92px}.cta{margin-top:22px}.name{font-size:54px}}
+@media (max-height:760px){.panel{padding-top:96px}.cta{margin-top:24px}}
+@media (max-height:700px){.panel{padding-top:88px}.cta{margin-top:20px}.name{font-size:54px}}
+@media (max-height:600px){.panel{padding-top:72px}.rule{margin:14px 0 16px}.cta{margin-top:16px;height:48px}.name{font-size:48px}.head{top:calc(80px + env(safe-area-inset-top))}.title{margin-top:10px}.line{font-size:12.5px}}
 /* opening animation */
 .again .splash{display:none}
 .again{--o:0s}
