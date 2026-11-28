@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Azizi Arshad · CEO &amp; Managing Director, Azizi Arshad Builders</title>
+<meta name="description" content="Digital card of Azizi Arshad, CEO &amp; Managing Director of Azizi Arshad Builders. Design &amp; Build for commercial spaces in Johor.">
+<meta name="theme-color" content="#1B2A38">
+<link rel="canonical" href="https://aab-builders.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Azizi Arshad · Azizi Arshad Builders">
+<meta property="og:description" content="CEO &amp; Managing Director. Design &amp; Build for commercial spaces. Tap to save contact.">
+<meta property="og:url" content="https://aab-builders.github.io/">
+<meta property="og:image" content="https://aab-builders.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="photo.jpg">
+<style>
+:root{--paper:#F4F2EE;--ink:#1B2A38;--sage:#5E7A6E;--sage-d:#4E6A5E;--stone:#E9E4DC;--brass:#B08D57;--line:rgba(233,228,220,.18);--ease:cubic-bezier(.22,.8,.24,1);--o:1.7s}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--stone);font-family:Jost,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lbl{font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+.stage{min-height:100svh;display:grid;place-items:center;padding:24px}
+.shell{position:relative;width:400px;height:800px;border-radius:24px;overflow:hidden;perspective:1600px;background:var(--ink);box-shadow:0 30px 60px -30px rgba(27,42,56,.45)}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s var(--ease)}
+.card.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow-x:hidden;overflow-y:auto}
+.front{background:var(--ink);color:var(--paper);display:flex;flex-direction:column}
+.photo{position:relative;height:330px;flex:none;background:var(--stone);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.chip{position:absolute;top:calc(16px + env(safe-area-inset-top));width:42px;height:42px;display:flex;align-items:center;justify-content:center;z-index:2}
+.chip.logo{left:16px}
+.chip.qr{right:16px;background:var(--paper);color:var(--ink)}
+.chip.qr .i{width:24px;height:24px}
+.bar{height:3px;background:var(--brass);transform-origin:left;flex:none}
+.body{padding:20px 22px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;flex:1}
+.name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:44px;line-height:1}
+.title{color:var(--brass);margin-top:9px}
+.desc{font-size:13.5px;color:var(--stone);margin-top:10px;line-height:1.5}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{padding:11px 0;text-align:center}.fact+.fact{border-left:1px solid var(--line)}
+.fact b{display:block;font-weight:500;font-size:17px;color:var(--paper);font-variant-numeric:tabular-nums}
+.fact span{font-size:11px;color:#b9b4ab;letter-spacing:.08em;text-transform:uppercase}
+.icons{display:flex;justify-content:space-between;margin-top:16px;padding:0 4px}
+.ic{width:50px;height:50px;border-radius:50%;border:1px solid rgba(233,228,220,.35);display:flex;align-items:center;justify-content:center;color:var(--paper);transition:background .2s,border-color .2s}
+.ic:hover{background:rgba(244,242,238,.08);border-color:var(--brass)}
+.cta{margin-top:14px;height:50px;background:var(--paper);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:500;font-size:14.5px;border-radius:2px;flex:none}
+.cta:active,.ic:active{transform:scale(.97)}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:14px;font-size:12px;color:#b9b4ab}
+.meta button{display:flex;align-items:center;gap:6px;color:var(--paper);font-size:12px;padding:6px 0}
+.meta .i{width:16px;height:16px}
+.back{background:var(--paper);color:var(--ink);transform:rotateY(180deg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px 28px;text-align:center}
+.qrbox{padding:16px;border:1px solid var(--ink);background:var(--paper)}
+.qrbox img{width:200px;height:200px;display:block}
+.btn2{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border:1px solid var(--ink);font-size:13.5px;font-weight:500;border-radius:2px}
+.btn2.solid{background:var(--ink);color:var(--paper)}
+.sheet{position:absolute;inset:0;z-index:30;visibility:hidden;display:flex;align-items:flex-end}
+.sheet .scrim{position:absolute;inset:0;background:rgba(15,24,34,.55);opacity:0;transition:opacity .3s}
+.sheet .panel{position:relative;width:100%;background:var(--paper);color:var(--ink);padding:22px 20px calc(20px + env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .45s var(--ease)}
+.sheet.open{visibility:visible}.sheet.open .scrim{opacity:1}.sheet.open .panel{transform:none}
+.panel h2{font-weight:500;font-size:17px;margin:6px 0 4px}
+.panel p{font-size:13px;color:var(--sage-d)}
+.opt{display:flex;align-items:center;justify-content:space-between;width:100%;padding:15px 2px;border-bottom:1px solid var(--stone);font-size:15px;text-align:left}
+.opt:after{content:"";width:8px;height:8px;border-top:1.5px solid var(--brass);border-right:1.5px solid var(--brass);transform:rotate(45deg)}
+.close{position:absolute;top:14px;right:14px;width:40px;height:40px;display:flex;align-items:center;justify-content:center}
+.splash{position:absolute;inset:0;background:var(--ink);z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--paper);font-size:13px;padding:10px 16px;border-radius:2px;opacity:0;transition:.3s;pointer-events:none;z-index:50}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:480px),(max-height:820px) and (max-width:900px){
+  .stage{padding:0;display:block}
+  .shell{width:100vw;height:100svh;border-radius:0;box-shadow:none}
+  .photo{height:clamp(230px,42svh,360px)}
+}
+/* opening animation */
+.again .splash{display:none}
+.again{--o:0s}
+.play .splash{animation:splashOut .7s var(--ease) 1.55s both}
+.play .s-p1{animation:peakUp .7s var(--ease) .15s both}
+.play .s-p2{animation:peakUp .7s var(--ease) .32s both}
+.play .s-bar{animation:barGrow .55s var(--ease) .75s both}
+.play .s-word{animation:wordIn .8s var(--ease) .95s both}
+.play .photo{animation:wipeUp 1s var(--ease) calc(var(--o) + .05s) both}
+.play .photo img{animation:zoomOut 1.2s var(--ease) calc(var(--o) + .1s) both}
+.play .chip{animation:fadeIn .5s ease calc(var(--o) + .8s) both}
+.play .bar{animation:barGrow .7s var(--ease) calc(var(--o) + .55s) both}
+.play .rise{animation:rise .7s var(--ease) calc(var(--o) + .7s + var(--d,0) * .09s) both}
+.play .ic{animation:pop .5s var(--ease) calc(var(--o) + 1.3s + var(--d,0) * .07s) both}
+.skip *,.skip{animation-duration:1ms!important;animation-delay:0s!important}
+@keyframes splashOut{to{transform:translateY(-100%);visibility:hidden}}
+@keyframes peakUp{from{transform:translateY(46px);opacity:0}to{transform:none;opacity:1}}
+@keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wordIn{from{letter-spacing:.7em;opacity:0}to{letter-spacing:.3em;opacity:1}}
+@keyframes wipeUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.splash{display:none}.play *{animation:none!important}.card,.sheet .panel,.sheet .scrim{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z"/><path d="M3 7l9 6l9 -6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M16.5 7.5v.01"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0"/><path d="M16 19h6"/><path d="M19 16v6"/><path d="M6 21v-2a4 4 0 0 1 4 -4h4"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/><path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/><path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/><path d="M8.7 10.7l6.6 -3.4"/><path d="M8.7 13.3l6.6 3.4"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6h-6z"/><path d="M14 4h6v6h-6z"/><path d="M4 14h6v6h-6z"/><path d="M7 17v.01"/><path d="M14 14h3"/><path d="M20 14v.01"/><path d="M14 14v3"/><path d="M14 20h3"/><path d="M17 17h3"/><path d="M20 17v3"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M9 14l-4 -4l4 -4"/><path d="M5 10h11a4 4 0 1 1 0 8h-1"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.66 16.66l-4.24 4.24a2 2 0 0 1 -2.83 0l-4.25 -4.24a8 8 0 1 1 11.32 0z"/></symbol>
+  <symbol id="logo" viewBox="0 0 207 180"><defs><mask id="lm"><rect width="207" height="180" fill="#fff"/><polygon points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" stroke="#000" stroke-width="8"/></mask></defs><polygon points="88.5,0 177.01,160.59 147.01,160.59 88.5,54.44 30,160.59 0,160.59" fill="currentColor" mask="url(#lm)"/><polygon points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" fill="currentColor"/><rect y="171.52" width="206.97" height="8.4" fill="#B08D57"/></symbol>
+</svg>
+
+<main class="stage">
+<div class="shell play" id="shell">
+
+  <div class="card" id="card">
+    <section class="face front" id="front" aria-label="Contact card">
+      <div class="photo"><img src="photo.jpg" alt="Portrait of Azizi Arshad" width="640" height="707"></div>
+      <span class="chip logo" style="color:var(--ink)" aria-hidden="true"><svg width="34" height="30"><use href="#logo"/></svg></span>
+      <button class="chip qr" id="toBack" aria-label="Show QR code to share this card"><svg class="i"><use href="#i-qr"/></svg></button>
+      <div class="bar"></div>
+      <div class="body">
+        <h1 class="name rise" style="--d:0">Azizi Arshad</h1>
+        <p class="lbl title rise" style="--d:1">CEO &amp; Managing Director</p>
+        <p class="desc rise" style="--d:2">Azizi Arshad Builders. Design &amp; Build for commercial spaces: schools, F&amp;B and corporate offices.</p>
+        <div class="facts rise" style="--d:3">
+          <div class="fact"><b id="yr">2022</b><span>Established</span></div>
+          <div class="fact"><b>BQ</b><span>Itemised</span></div>
+          <div class="fact"><b>1</b><span>Team</span></div>
+        </div>
+        <nav class="icons" aria-label="Contact options">
+          <a class="ic" style="--d:0" id="call" aria-label="Call Azizi"><svg class="i"><use href="#i-phone"/></svg></a>
+          <button class="ic" style="--d:1" id="wa" aria-label="WhatsApp Azizi"><svg class="i"><use href="#i-wa"/></svg></button>
+          <a class="ic" style="--d:2" id="mail" aria-label="Email Azizi"><svg class="i"><use href="#i-mail"/></svg></a>
+          <a class="ic" style="--d:3" id="ig" target="_blank" rel="noopener" aria-label="Instagram @aziziarshadbuilders"><svg class="i"><use href="#i-ig"/></svg></a>
+        </nav>
+        <a class="cta rise" style="--d:7" id="save" href="azizi-arshad-aab.vcf" download="Azizi-Arshad-AAB.vcf"><svg class="i"><use href="#i-user"/></svg>Save contact</a>
+        <div class="meta rise" style="--d:8">
+          <span style="display:flex;align-items:center;gap:6px"><svg class="i" style="width:16px;height:16px"><use href="#i-pin"/></svg>Ulu Tiram, Johor</span>
+          <button id="share1"><svg class="i"><use href="#i-share"/></svg>Share card</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="face back" id="back" aria-label="QR code" inert>
+      <p class="lbl" style="color:var(--sage-d)">Scan to open this card</p>
+      <div class="qrbox"><img src="qr.svg" alt="QR code linking to this digital card"></div>
+      <div>
+        <p style="font-weight:500;font-size:17px">Azizi Arshad</p>
+        <p class="lbl" style="color:var(--sage-d);margin-top:5px">Azizi Arshad Builders</p>
+      </div>
+      <div style="width:28px;height:2px;background:var(--brass)"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+        <button class="btn2 solid" id="share2"><svg class="i"><use href="#i-share"/></svg>Share card</button>
+        <button class="btn2" id="toFront"><svg class="i"><use href="#i-back"/></svg>Back</button>
+      </div>
+      <p class="lbl" style="color:var(--sage-d);letter-spacing:.12em;margin-top:6px">Designed to pass. Built to open.</p>
+    </section>
+  </div>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" inert>
+    <div class="scrim" data-close></div>
+    <div class="panel">
+      <button class="close" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+      <p class="lbl" style="color:var(--sage-d)">WhatsApp</p>
+      <h2 id="sheetTitle">What type of project is it?</h2>
+      <p>This starts the chat with the right context.</p>
+      <div style="margin-top:8px" id="opts"></div>
+    </div>
+  </div>
+
+  <div class="splash" id="splash" aria-hidden="true" title="Tap to skip">
+    <svg width="86" height="75" viewBox="0 0 207 180" style="overflow:hidden">
+      <defs><mask id="sm"><rect width="207" height="180" fill="#fff"/><polygon points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" stroke="#000" stroke-width="8"/></mask></defs>
+      <g mask="url(#sm)"><polygon class="s-p1" points="88.5,0 177.01,160.59 147.01,160.59 88.5,54.44 30,160.59 0,160.59" fill="#F4F2EE"/></g>
+      <polygon class="s-p2" points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" fill="#F4F2EE"/>
+      <rect class="s-bar" y="171.52" width="206.97" height="8.4" fill="#B08D57" style="transform-origin:0 0"/>
+    </svg>
+    <p class="lbl s-word" style="color:var(--paper);letter-spacing:.3em">Azizi Arshad Builders</p>
+  </div>
+</div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const CARD = {
+  url: 'https://aab-builders.github.io/',
+  name: 'Azizi Arshad',
+  tel: '+60177371849',
+  wa: '60177371849',
+  email: 'aziziarshadbuilder@gmail.com',
+  ig: 'https://instagram.com/aziziarshadbuilders',
+  cfToken: '',
+  segments: [
+    ['School / institution', 'a school / institution'],
+    ['F&B / food production', 'an F&B / food production'],
+    ['Corporate / factory office', 'a corporate / factory office'],
+    ['Other', 'a']
+  ]
+};
+const $ = id => document.getElementById(id);
+const shell = $('shell'), card = $('card'), sheet = $('sheet');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function track(name) { if (typeof window.aabTrack === 'function') window.aabTrack(name); }
+if (CARD.cfToken) {
+  const s = document.createElement('script');
+  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({ token: CARD.cfToken }));
+  document.head.appendChild(s);
+}
+
+$('call').href = 'tel:' + CARD.tel;
+$('mail').href = 'mailto:' + CARD.email + '?subject=' + encodeURIComponent('Enquiry via digital card');
+$('ig').href = CARD.ig;
+$('call').onclick = () => track('call');
+$('mail').onclick = () => track('email');
+$('ig').onclick = () => track('instagram');
+$('save').onclick = () => { track('save'); toast('Opening contact…'); };
+
+// Opening: full once per session, short after that; tap splash to skip.
+let seen = false;
+try { seen = sessionStorage.getItem('aab-card-seen') === '1'; sessionStorage.setItem('aab-card-seen', '1'); } catch (e) {}
+if (seen) shell.classList.add('again');
+const yr = $('yr');
+function countYear(delay) {
+  if (reduce) return;
+  yr.textContent = '2000';
+  setTimeout(() => { let n = 2000; const t = setInterval(() => { yr.textContent = ++n; if (n >= 2022) clearInterval(t); }, 28); }, delay);
+}
+countYear(seen ? 900 : 2600);
+$('splash').onclick = () => { shell.classList.add('skip'); yr.textContent = '2022'; };
+
+// Flip
+function flip(toBack) {
+  card.classList.toggle('flipped', toBack);
+  $('front').inert = toBack; $('back').inert = !toBack;
+  if (toBack) track('qr');
+  setTimeout(() => (toBack ? $('toFront') : $('toBack')).focus({ preventScroll: true }), 450);
+}
+$('toBack').onclick = () => flip(true);
+$('toFront').onclick = () => flip(false);
+
+// WhatsApp project picker
+const opts = $('opts');
+CARD.segments.forEach(([label, phrase], i) => {
+  const b = document.createElement('button');
+  b.className = 'opt'; b.textContent = label;
+  b.onclick = () => {
+    const msg = `Hi Azizi, I got your digital card. I'm looking at ${phrase} project.`;
+    track('whatsapp-' + ['school', 'fnb', 'office', 'other'][i]);
+    window.open('https://wa.me/' + CARD.wa + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    closeSheet();
+  };
+  opts.appendChild(b);
+});
+function openSheet() { sheet.inert = false; sheet.classList.add('open'); setTimeout(() => opts.firstChild.focus(), 200); }
+function closeSheet() { sheet.classList.remove('open'); sheet.inert = true; $('wa').focus({ preventScroll: true }); }
+$('wa').onclick = openSheet;
+sheet.querySelectorAll('[data-close]').forEach(el => el.onclick = closeSheet);
+addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
+
+// Share
+async function share() {
+  track('share');
+  const data = { title: 'Azizi Arshad · Azizi Arshad Builders', text: 'Digital card of Azizi Arshad, CEO & Managing Director, Azizi Arshad Builders.', url: CARD.url };
+  if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(CARD.url); toast('Link copied'); }
+  catch (e) { toast(CARD.url); }
+}
+$('share1').onclick = share; $('share2').onclick = share;
+
+let tt;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200); }
+</script>
+</body>
+</html>
