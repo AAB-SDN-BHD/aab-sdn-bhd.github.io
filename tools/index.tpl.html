@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Azizi Arshad · CEO &amp; Managing Director, Azizi Arshad Builders</title>
+<meta name="description" content="Digital card of Azizi Arshad, CEO &amp; Managing Director of Azizi Arshad Builders. Design &amp; Build for commercial spaces in Johor.">
+<meta name="theme-color" content="#1B2A38">
+<link rel="canonical" href="https://aab-sdn-bhd.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Azizi Arshad · Azizi Arshad Builders">
+<meta property="og:description" content="CEO &amp; Managing Director. Design &amp; Build for commercial spaces. Tap to save contact.">
+<meta property="og:url" content="https://aab-sdn-bhd.github.io/">
+<meta property="og:image" content="https://aab-sdn-bhd.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="photo.jpg">
+<style>
+:root{--paper:#F4F2EE;--ink:#1B2A38;--sage-d:#4E6A5E;--stone:#E9E4DC;--brass:#B08D57;--ease:cubic-bezier(.22,.8,.24,1);--o:1.7s}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--stone);font-family:Jost,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.stage{min-height:100svh;display:grid;place-items:center;padding:24px}
+.shell{position:relative;width:400px;height:800px;border-radius:24px;overflow:hidden;background:var(--stone);box-shadow:0 30px 60px -30px rgba(27,42,56,.45)}
+.wm{position:absolute;top:calc(34px + env(safe-area-inset-top));left:26px;font-size:9.5px;font-weight:500;letter-spacing:.22em;line-height:1.5;z-index:3}
+.head{position:absolute;top:calc(94px + env(safe-area-inset-top));left:26px;z-index:3}
+.name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:60px;line-height:.9}
+.title{font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);margin-top:14px;line-height:1.6}
+.photo{position:absolute;top:calc(128px + env(safe-area-inset-top));right:-60px;width:min(72%,290px);z-index:1;pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 60% 68% at 50% 36%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 60% 68% at 50% 36%,#000 60%,transparent 100%)}
+.photo img{width:100%;height:auto;display:block}
+.panel{position:absolute;left:0;right:0;bottom:0;z-index:2;color:var(--paper);padding:118px 26px calc(26px + env(safe-area-inset-bottom));
+  background:linear-gradient(to bottom,rgba(27,42,56,0) 0,rgba(27,42,56,.05) 15px,rgba(27,42,56,.16) 30px,rgba(27,42,56,.33) 45px,rgba(27,42,56,.53) 60px,rgba(27,42,56,.72) 75px,rgba(27,42,56,.87) 90px,rgba(27,42,56,.96) 105px,var(--ink) 118px)}
+.line{font-size:13.5px;color:var(--stone);line-height:1.5}
+.rule{width:32px;height:1.5px;background:var(--brass);margin:18px 0 22px;transform-origin:left}
+.apps{display:flex;justify-content:space-between;padding:0 14px}
+.app{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;color:#c9c4bb;letter-spacing:.04em}
+.tile{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.app:active .tile{transform:scale(.92)}
+.tile svg{width:24px;height:24px}
+.t-phone{background:#34C759}.t-wa{background:#25D366}.t-mail{background:#fff}
+.t-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.cta{margin-top:30px;height:52px;background:var(--paper);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:500;font-size:14.5px;border-radius:2px}
+.cta:active{transform:scale(.98)}
+.sheet{position:absolute;inset:0;z-index:30;visibility:hidden;display:flex;align-items:flex-end}
+.scrim{position:absolute;inset:0;background:rgba(15,24,34,.55);opacity:0;transition:opacity .3s}
+.sp{position:relative;width:100%;background:var(--paper);color:var(--ink);padding:22px 22px calc(28px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0;transform:translateY(100%);transition:transform .45s var(--ease)}
+.sheet.open{visibility:visible}.sheet.open .scrim{opacity:1}.sheet.open .sp{transform:none}
+.sh-top{display:flex;align-items:center;gap:12px}
+.sh-top .tile{width:40px;height:40px;border-radius:10px}.sh-top .tile svg{width:21px;height:21px}
+.lbl{font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d)}
+.big{font-size:21px;font-weight:500;margin:16px 0 18px;word-break:break-word}
+.acts{display:flex;gap:10px}
+.btn{flex:1;height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--ink);font-weight:500;font-size:14px;border-radius:2px}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.q{font-size:15px;font-weight:500;margin:14px 0 2px}.qs{font-size:12.5px;color:var(--sage-d)}
+.opt{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 2px;border-bottom:1px solid var(--stone);font-size:15px;text-align:left}
+.opt:after{content:"";width:7px;height:7px;border-top:1.5px solid var(--brass);border-right:1.5px solid var(--brass);transform:rotate(45deg)}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;font-size:24px;line-height:1;color:#6b7680}
+.splash{position:absolute;inset:0;background:var(--ink);z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;cursor:pointer}
+.slbl{font-size:11px;font-weight:500;text-transform:uppercase;color:var(--paper);letter-spacing:.3em}
+.toast{position:fixed;left:50%;bottom:calc(110px + env(safe-area-inset-bottom));transform:translate(-50%,10px);background:var(--ink);color:var(--paper);font-size:13px;padding:9px 14px;opacity:0;transition:.3s;z-index:50;border-radius:2px;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:480px),(max-height:820px) and (max-width:900px){
+  .stage{padding:0;display:block}
+  .shell{width:100vw;height:100svh;border-radius:0;box-shadow:none}
+}
+@media (max-height:700px){.panel{padding-top:92px}.cta{margin-top:22px}.name{font-size:54px}}
+/* opening animation */
+.again .splash{display:none}
+.again{--o:0s}
+.play .splash{animation:splashOut .7s var(--ease) 1.55s both}
+.play .s-p1{animation:peakUp .7s var(--ease) .15s both}
+.play .s-p2{animation:peakUp .7s var(--ease) .32s both}
+.play .s-bar{animation:barGrow .55s var(--ease) .75s both}
+.play .s-word{animation:wordIn .8s var(--ease) .95s both}
+.play .photo{animation:photoIn 1.1s var(--ease) calc(var(--o) + .05s) both}
+.play .rise{animation:rise .7s var(--ease) calc(var(--o) + var(--d,0) * .1s) both}
+.play .rule{animation:barGrow .6s var(--ease) calc(var(--o) + .5s) both}
+.play .app{animation:pop .5s var(--ease) calc(var(--o) + .6s + var(--d,0) * .07s) both}
+.skip *,.skip{animation-duration:1ms!important;animation-delay:0s!important}
+@keyframes splashOut{to{transform:translateY(-100%);visibility:hidden}}
+@keyframes peakUp{from{transform:translateY(46px);opacity:0}to{transform:none;opacity:1}}
+@keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wordIn{from{letter-spacing:.7em;opacity:0}to{letter-spacing:.3em;opacity:1}}
+@keyframes photoIn{from{transform:translateY(24px) scale(1.06);opacity:0}to{transform:none;opacity:1}}
+@keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.splash{display:none}.play *{animation:none!important}.sp,.scrim{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-phone" viewBox="0 0 24 24"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="g-wa" viewBox="0 0 24 24"><path fill="#fff" d="__WA__"/></symbol>
+  <symbol id="g-ig" viewBox="0 0 24 24"><path fill="#fff" d="__IG__"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path fill="#EA4335" d="__GM__"/></symbol>
+</svg>
+
+<main class="stage">
+<div class="shell play" id="shell">
+  <p class="wm rise" style="--d:0">AZIZI ARSHAD<br>BUILDERS</p>
+  <div class="head">
+    <h1 class="name rise" style="--d:1">Azizi<br>Arshad</h1>
+    <p class="title rise" style="--d:2">CEO &amp;<br>Managing Director</p>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Azizi Arshad" width="720" height="960"></div>
+
+  <section class="panel" id="panel">
+    <p class="line rise" style="--d:3">Design &amp; Build for commercial spaces.<br>Schools, F&amp;B and corporate offices.</p>
+    <div class="rule"></div>
+    <nav class="apps" aria-label="Contact Azizi">
+      <button class="app" style="--d:0" data-s="phone" aria-haspopup="dialog"><span class="tile t-phone"><svg aria-hidden="true"><use href="#g-phone"/></svg></span>Call</button>
+      <button class="app" style="--d:1" data-s="wa" aria-haspopup="dialog"><span class="tile t-wa"><svg aria-hidden="true"><use href="#g-wa"/></svg></span>WhatsApp</button>
+      <button class="app" style="--d:2" data-s="mail" aria-haspopup="dialog"><span class="tile t-mail"><svg aria-hidden="true"><use href="#g-mail"/></svg></span>Email</button>
+      <button class="app" style="--d:3" data-s="ig" aria-haspopup="dialog"><span class="tile t-ig"><svg aria-hidden="true"><use href="#g-ig"/></svg></span>Instagram</button>
+    </nav>
+    <a class="cta rise" style="--d:8" id="save" href="azizi-arshad-aab.vcf" download="Azizi-Arshad-AAB.vcf">Save contact</a>
+  </section>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Contact details" inert>
+    <div class="scrim" data-x></div>
+    <div class="sp" id="sp"></div>
+  </div>
+
+  <div class="splash" id="splash" aria-hidden="true" title="Tap to skip">
+    <svg width="86" height="75" viewBox="0 0 207 180" style="overflow:hidden">
+      <defs><mask id="sm"><rect width="207" height="180" fill="#fff"/><polygon points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" stroke="#000" stroke-width="8"/></mask></defs>
+      <g mask="url(#sm)"><polygon class="s-p1" points="88.5,0 177.01,160.59 147.01,160.59 88.5,54.44 30,160.59 0,160.59" fill="#F4F2EE"/></g>
+      <polygon class="s-p2" points="118.46,0 206.97,160.59 176.97,160.59 118.46,54.44 59.96,160.59 29.96,160.59" fill="#F4F2EE"/>
+      <rect class="s-bar" y="171.52" width="206.97" height="8.4" fill="#B08D57" style="transform-origin:0 0"/>
+    </svg>
+    <p class="slbl s-word">Azizi Arshad Builders</p>
+  </div>
+</div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const CARD = {
+  url: 'https://aab-sdn-bhd.github.io/',
+  tel: '+60177371849',
+  telShow: '017-737 1849',
+  wa: '60177371849',
+  email: 'aziziarshadbuilder@gmail.com',
+  ig: 'aziziarshadbuilders',
+  cfToken: '',
+  segments: [
+    ['School / institution', 'a school / institution', 'school'],
+    ['F&B / food production', 'an F&B / food production', 'fnb'],
+    ['Corporate / factory office', 'a corporate / factory office', 'office'],
+    ['Other', 'a', 'other']
+  ]
+};
+const $ = id => document.getElementById(id);
+const shell = $('shell'), sheet = $('sheet'), sp = $('sp');
+function track(name) { if (typeof window.aabTrack === 'function') window.aabTrack(name); }
+if (CARD.cfToken) {
+  const s = document.createElement('script');
+  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({ token: CARD.cfToken }));
+  document.head.appendChild(s);
+}
+
+// Opening: full once per session, short after that; tap the splash to skip.
+try { if (sessionStorage.getItem('aab-card-seen') === '1') shell.classList.add('again'); sessionStorage.setItem('aab-card-seen', '1'); } catch (e) {}
+$('splash').onclick = () => shell.classList.add('skip');
+
+// Sheets: tap an icon to reveal its details
+const tile = (c, g) => `<span class="tile ${c}"><svg aria-hidden="true"><use href="#${g}"/></svg></span>`;
+const head = (c, g, t) => `<button class="x" data-x aria-label="Close">×</button><div class="sh-top">${tile(c, g)}<span class="lbl">${t}</span></div>`;
+const VIEWS = {
+  phone: () => `${head('t-phone', 'g-phone', 'Phone')}<p class="big">${CARD.telShow}</p>
+    <div class="acts"><a class="btn solid" data-t="call" href="tel:${CARD.tel}">Call</a><button class="btn" data-copy="${CARD.telShow}">Copy</button></div>`,
+  mail: () => `${head('t-mail', 'g-mail', 'Email')}<p class="big" style="font-size:17px">${CARD.email}</p>
+    <div class="acts"><a class="btn solid" data-t="email" href="mailto:${CARD.email}?subject=${encodeURIComponent('Enquiry via digital card')}">Write email</a><button class="btn" data-copy="${CARD.email}">Copy</button></div>`,
+  ig: () => `${head('t-ig', 'g-ig', 'Instagram')}<p class="big">@${CARD.ig}</p>
+    <div class="acts"><a class="btn solid" data-t="instagram" target="_blank" rel="noopener" href="https://instagram.com/${CARD.ig}">Open Instagram</a></div>`,
+  wa: () => `${head('t-wa', 'g-wa', 'WhatsApp')}<p class="q">What type of project is it?</p><p class="qs">This starts the chat with the right context.</p>
+    <div style="margin-top:6px">${CARD.segments.map((s, i) => `<button class="opt" data-seg="${i}">${s[0]}</button>`).join('')}</div>`
+};
+let opener = null;
+function openSheet(kind, btn) {
+  opener = btn; sp.innerHTML = VIEWS[kind]();
+  sheet.inert = false; sheet.classList.add('open'); track('open-' + kind);
+  setTimeout(() => (sp.querySelector('.btn, .opt') || sp.querySelector('.x')).focus({ preventScroll: true }), 250);
+}
+function closeSheet() { sheet.classList.remove('open'); sheet.inert = true; if (opener) opener.focus({ preventScroll: true }); }
+document.querySelectorAll('.app').forEach(b => b.onclick = () => openSheet(b.dataset.s, b));
+sheet.addEventListener('click', e => {
+  if (e.target.closest('[data-x]')) return closeSheet();
+  const t = e.target.closest('[data-t]'); if (t) track(t.dataset.t);
+  const cp = e.target.closest('[data-copy]');
+  if (cp) { (navigator.clipboard ? navigator.clipboard.writeText(cp.dataset.copy) : Promise.reject()).then(() => toast('Copied'), () => toast(cp.dataset.copy)); }
+  const sg = e.target.closest('[data-seg]');
+  if (sg) {
+    const s = CARD.segments[+sg.dataset.seg];
+    track('whatsapp-' + s[2]);
+    window.open('https://wa.me/' + CARD.wa + '?text=' + encodeURIComponent(`Hi Azizi, I got your digital card. I'm looking at ${s[1]} project.`), '_blank', 'noopener');
+    closeSheet();
+  }
+});
+addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
+$('save').onclick = () => { track('save'); toast('Opening contact…'); };
+
+let tt;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2000); }
+</script>
+</body>
+</html>
