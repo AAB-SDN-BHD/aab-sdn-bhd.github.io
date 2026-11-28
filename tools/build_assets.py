@@ -9,7 +9,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://aab-builders.github.io/"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://aab-sdn-bhd.github.io/"
 
 PAPER, INK, SAGE_D, STONE, BRASS = "#F4F2EE", "#1B2A38", "#4E6A5E", "#E9E4DC", "#B08D57"
 
