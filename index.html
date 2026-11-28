@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="photo.jpg">
+<link rel="preload" as="image" href="photo.jpg?v=20261128170938">
 <style>
 :root{color-scheme:light dark;--paper:#F4F2EE;--ink:#1B2A38;--sage-d:#4E6A5E;--stone:#E9E4DC;--brass:#B08D57;--ease:cubic-bezier(.22,.8,.24,1);--o:1.7s}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -145,7 +145,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <h1 class="name rise" style="--d:1">Azizi<br>Arshad</h1>
     <p class="title rise" style="--d:2">CEO &amp;<br>Managing Director</p>
   </div>
-  <div class="photo"><img src="photo.jpg" alt="Portrait of Azizi Arshad" width="720" height="960"></div>
+  <div class="photo"><img src="photo.jpg?v=20261128170938" alt="Portrait of Azizi Arshad" width="720" height="960"></div>
 
   <section class="panel" id="panel">
     <p class="line rise" style="--d:3">Design &amp; Build for commercial spaces.<br>Schools, F&amp;B and corporate offices.</p>
@@ -156,12 +156,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <button class="app" style="--d:2" data-s="mail" aria-haspopup="dialog"><span class="tile t-mail"><svg aria-hidden="true"><use href="#g-mail"/></svg></span>Email</button>
       <button class="app" style="--d:3" data-s="ig" aria-haspopup="dialog"><span class="tile t-ig"><svg aria-hidden="true"><use href="#g-ig"/></svg></span>Instagram</button>
     </nav>
-    <a class="cta rise" style="--d:8" id="save" href="azizi-arshad-aab.vcf" download="Azizi-Arshad-AAB.vcf">Save contact</a>
+    <a class="cta rise" style="--d:8" id="save" href="azizi-arshad-aab.vcf?v=20261128170938" download="Azizi-Arshad-AAB.vcf">Save contact</a>
   </section>
  </div>
  <section class="face back" id="back" aria-label="QR code and share" inert>
   <div class="blogo"><svg aria-hidden="true"><use href="#logo"/></svg><p>AZIZI ARSHAD BUILDERS</p></div>
-  <div class="qrbox"><img src="qr.svg" alt="QR code linking to this digital card" width="196" height="196"></div>
+  <div class="qrbox"><img src="qr.svg?v=20261128170938" alt="QR code linking to this digital card" width="196" height="196"></div>
   <div><p class="bname">Azizi Arshad</p><p class="tag" style="margin-top:6px">Scan to open my digital card</p></div>
   <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
     <button class="btn2 solid" id="share"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg>Share card</button>
@@ -205,6 +205,22 @@ const CARD = {
     ['Other', 'a', 'other']
   ]
 };
+const BUILD = '20261128170938';
+// Auto-update: anyone holding an old copy (cache, in-app browser, open tab) is moved to the latest build.
+async function checkLatest() {
+  try {
+    const r = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+    const { build } = await r.json();
+    const key = 'aab-reload-' + build;
+    if (build && build !== BUILD && !sessionStorage.getItem(key)) {
+      sessionStorage.setItem(key, '1');
+      location.replace(location.pathname + '?v=' + build + location.hash);
+    }
+  } catch (e) {}
+}
+checkLatest();
+addEventListener('pageshow', e => { if (e.persisted) checkLatest(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkLatest(); });
 const $ = id => document.getElementById(id);
 const shell = $('shell'), sheet = $('sheet'), sp = $('sp');
 function track(name) { if (typeof window.aabTrack === 'function') window.aabTrack(name); }

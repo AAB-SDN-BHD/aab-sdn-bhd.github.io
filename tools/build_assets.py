@@ -88,7 +88,7 @@ vcf = "\r\n".join([
     f"TEL;TYPE=CELL:{TEL}", f"EMAIL;TYPE=INTERNET,WORK:{EMAIL}",
     "ADR;TYPE=WORK:;;;Ulu Tiram;Johor;;Malaysia",
     f"URL:{URL}", f"X-SOCIALPROFILE;TYPE=instagram:{IG}",
-    "NOTE:Design & Build for commercial spaces. Designed to pass. Built to open.",
+    f"NOTE:Design & Build for commercial spaces. Latest details, always up to date: {URL}",
     ph, "END:VCARD", ""])
 open(os.path.join(ROOT, "azizi-arshad-aab.vcf"), "w", newline="").write(vcf)
 print("azizi-arshad-aab.vcf", len(vcf) // 1024, "KB")

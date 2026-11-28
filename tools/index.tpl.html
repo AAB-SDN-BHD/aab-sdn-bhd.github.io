@@ -205,6 +205,22 @@ const CARD = {
     ['Other', 'a', 'other']
   ]
 };
+const BUILD = '__BUILD__';
+// Auto-update: anyone holding an old copy (cache, in-app browser, open tab) is moved to the latest build.
+async function checkLatest() {
+  try {
+    const r = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+    const { build } = await r.json();
+    const key = 'aab-reload-' + build;
+    if (build && build !== BUILD && !sessionStorage.getItem(key)) {
+      sessionStorage.setItem(key, '1');
+      location.replace(location.pathname + '?v=' + build + location.hash);
+    }
+  } catch (e) {}
+}
+checkLatest();
+addEventListener('pageshow', e => { if (e.persisted) checkLatest(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkLatest(); });
 const $ = id => document.getElementById(id);
 const shell = $('shell'), sheet = $('sheet'), sp = $('sp');
 function track(name) { if (typeof window.aabTrack === 'function') window.aabTrack(name); }
